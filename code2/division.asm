@@ -15,16 +15,16 @@ condition_check:
 	
 _if_correct:
 	mov rsi,msg1
-	mov rdx,18
+	mov rdx,17
 	jmp _print
 _if_wrong:
 	mov rsi,msg2
-	mov rdx,16
+	mov rdx,15
 	jmp _print
 _print:
 	;printchar
 	mov rax,1
-	mov rdx,1
+	mov rdi,1
 	syscall
 _exit:
 	mov rax,60
@@ -32,5 +32,5 @@ _exit:
 	syscall
 
 section .rodata
-	db msg1 `devision correct\n`,0
-	db msg2 `devision wrong\n`,0
+	 msg1:db `devision correct\n`,0
+	 msg2:db `devision wrong\n`,0

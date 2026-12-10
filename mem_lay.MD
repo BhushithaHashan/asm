@@ -1,4 +1,4 @@
-# 2.13 A Tour of a Process's Virtual Address Space
+#  A Tour of a Process's Virtual Address Space
 
 All right, we've talked about sections, ELF executables, the linker, and how the kernel loads a program into memory.
 

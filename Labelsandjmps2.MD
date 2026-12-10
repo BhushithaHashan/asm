@@ -1,4 +1,4 @@
-## **2.14 Labels and Jumps: How Does Assembly Change Execution Flow?**
+## ** Labels and Jumps: How Does Assembly Change Execution Flow?**
 
 So far, we've mostly written instructions one after another. The CPU executes one instruction, moves to the next, executes that one, and continues.
 
